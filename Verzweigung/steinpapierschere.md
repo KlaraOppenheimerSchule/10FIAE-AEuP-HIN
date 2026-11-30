@@ -1,4 +1,4 @@
-# Stein Papier Schere
+# Schere, Stein, Papiee
 
 
 ### Schwiergkeitsgrad: **
