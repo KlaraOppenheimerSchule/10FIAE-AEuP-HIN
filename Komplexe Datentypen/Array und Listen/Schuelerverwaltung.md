@@ -2,7 +2,7 @@
 
 ### Schwierigkeitsgrad: **
 
-Eine Klasse hat eine feste Anzahl von Schüler /-innen. Für jede Person sollen Noten gespeichert werden (jede / r Schüler / -inn) hat einen Datentype.
+Eine Klasse hat eine feste Anzahl von Schüler /-innen. Für jede Person sollen Noten gespeichert werden (jede/-r Schüler/-in) hat einen Datentyp.
 
 **Aufgaben**
 1. Legen Sie eine Datenstruktur mit 5 Noten (Ganzzahl 1 bis 6) an. Lassen Sie sich alle Noten ausgeben. 
